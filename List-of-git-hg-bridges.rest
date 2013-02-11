@@ -1,0 +1,33 @@
+This page lists various tools which are meant to allow access to Mercurial repositories via git. See also https://github.com/dubiousjim/yagh
+
+TODO: Turn this into a full fledged comparison page (in particular, summarize for each bridge how to use it; and list problems as well as unique abilities of each).
+
+- :Name: ``gitifyg``
+  :Homepage: https://github.com/buchuki/gitifyhg
+  :Status: under active development
+  :Notes: Implemented as git remote helper. Partially derived from Felipe's remote helper
+
+- :Name: Felipe Contreras' remote-hg
+  :Homepage: https://github.com/felipec/git/commits/fc/remote/hg
+  :Status: Part of git.git since v1.8.1 as contrib/remote-helpers/git-remote-hg
+  :Notes: Implemented as git remote helper.
+
+- :Name: msysgit remote-hg
+  :Homepage: https://github.com/msysgit/git
+  :Status: inactive (?); last commit by authors 2012-04-09
+  :Notes: Implemented as git remote helper. A version rebased on recent git.git and with some fixes can be found at https://github.com/fingolfin/git/commits/remote-hg
+
+- :Name: rfk/git-remote-hg
+  :Homepage: https://github.com/rfk/git-remote-hg
+  :Status: inactive; last commit by authors 2011-10-05
+  :Notes: Implemented as git remote helper, based on hg-git
+
+- :Name: git-hg
+  :Homepage: https://github.com/cosmin/git-hg
+  :Status: active, last commit 2012-12-12
+  :Notes: TODO
+
+- :Name: git-hg-again
+  :Homepage: https://github.com/abourget/git-hg-again
+  :Status: inactive (?); last commit by authors 2012-05-30
+  :Notes: three commits in total (including one merge commit)
