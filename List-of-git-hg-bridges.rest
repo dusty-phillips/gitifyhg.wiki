@@ -2,7 +2,7 @@ This page lists various tools which are meant to allow access to Mercurial repos
 
 TODO: Turn this into a full fledged comparison page (in particular, summarize for each bridge how to use it; and list problems as well as unique abilities of each).
 
-- :Name: ``gitifyg``
+- :Name: ``gitifyhg``
   :Homepage: https://github.com/buchuki/gitifyhg
   :Status: under active development
   :Notes: Implemented as git remote helper. Partially derived from Felipe's remote helper
