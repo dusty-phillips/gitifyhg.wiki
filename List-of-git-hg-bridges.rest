@@ -4,7 +4,7 @@ TODO: Turn this into a full fledged comparison page (in particular, summarize fo
 
 - :Name: ``gitifyhg``
   :Homepage: https://github.com/buchuki/gitifyhg
-  :Status: inactive, see https://github.com/buchuki/gitifyhg/commit/187c507234c7ec64169e2e3eee05f5888f94bb68
+  :Status: under active development
   :Notes: Implemented as git remote helper. Partially derived from Felipe's remote helper
 
 - :Name: Felipe Contreras' remote-hg
