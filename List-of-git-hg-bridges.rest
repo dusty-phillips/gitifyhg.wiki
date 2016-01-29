@@ -2,6 +2,10 @@ This page lists various tools which are meant to allow access to Mercurial repos
 
 TODO: Turn this into a full fledged comparison page (in particular, summarize for each bridge how to use it; and list problems as well as unique abilities of each).
 
+- :Name: ``git-cinnabar``
+  :Homepage: https://github.com/glandium/git-cinnabar
+  :Status: Active
+
 - :Name: ``gitifyhg``
   :Homepage: https://github.com/buchuki/gitifyhg
   :Status: inactive, see https://github.com/buchuki/gitifyhg/commit/187c507234c7ec64169e2e3eee05f5888f94bb68
@@ -9,7 +13,7 @@ TODO: Turn this into a full fledged comparison page (in particular, summarize fo
 
 - :Name: Felipe Contreras' remote-hg
   :Homepage: https://github.com/felipec/git/commits/fc/remote/hg
-  :Status: Part of git.git since v1.8.1 as contrib/remote-helpers/git-remote-hg
+  :Status: inactive, Evicted from git.git https://github.com/git/git/tree/8d530c4d64ffcc853889f7b385f554d53db375ed/contrib/remote-helpers. Last commit June 2015.
   :Notes: Implemented as git remote helper.
 
 - :Name: msysgit remote-hg
